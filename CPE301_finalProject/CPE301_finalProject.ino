@@ -1,3 +1,5 @@
+//Vansh Sachdeva, Gabriel Markovetski
+
 #include <DHT.h>
 #include <LiquidCrystal.h>
 #include <Wire.h>
