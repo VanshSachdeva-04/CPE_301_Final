@@ -1,6 +1,6 @@
 # CPE_301_Final
 
-Vansh Sachdeva, Gabriel Markovetski
+Vansh Sachdeva, Gabriel Markovetski, Team 35
 
 Evaporation Cooling System
 
